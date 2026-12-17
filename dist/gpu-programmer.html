@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7faf9">
+  <title>GPU programmer jobs for AI model training | GigMeadow</title>
+  <meta name="description" content="Prepare a small CUDA, WebGPU or shader example that shows which optimization worked and how you verified the result.">
+  <link rel="canonical" href="https://gigmeadow.com/gpu-programmer">
+  <link rel="icon" type="image/svg+xml" href="/sprout.svg">
+  <meta property="og:title" content="GPU programmer jobs for AI model training | GigMeadow">
+  <meta property="og:description" content="Prepare a small CUDA, WebGPU or shader example that shows which optimization worked and how you verified the result.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gigmeadow.com/gpu-programmer">
+  <meta property="og:image" content="https://gigmeadow.com/meadow.jpg">
+  <meta property="og:image:alt" content="GigMeadow’s rolling green hills">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/board.css?v=3">
+  <link rel="stylesheet" href="/pages.css?v=1">
+  <script src="/roles.js?v=1" defer></script>
+  <script src="/feed.js?v=3" defer></script>
+  <script src="/pages.js?v=1" defer></script>
+  <script src="/measure.js?v=1" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to guide</a>
+  <header>
+    <div class="head wrap">
+      <a class="brand" href="/" aria-label="GigMeadow home"><img src="/sprout.svg" alt="" width="39" height="39">GigMeadow</a>
+      <a class="back" href="/">Browse jobs <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="guide-banner">
+      <div class="wrap">
+        <p class="eyebrow">Remote AI jobs <span aria-hidden="true">/</span> Portfolio guide</p>
+        <h1>GPU <em>programmer</em></h1>
+        <p class="intro">Prepare a small CUDA, WebGPU or shader example that shows which optimization worked and how you verified the result.</p>
+      </div>
+    </div>
+    <div class="wrap columns">
+      <aside class="opening" data-job="cmxotjng2000002lkme7pjhoo" aria-labelledby="opening-title">
+        <h2 id="opening-title">Job via OpenTrain</h2>
+        <p id="availability" role="status">Enable JavaScript to check this opening.</p>
+        <div id="offer" hidden data-nosnippet>
+          <h3 id="name"></h3>
+          <div class="rate"><strong id="pay"></strong><p id="terms"></p></div>
+          <p id="schedule"></p>
+          <details><summary id="country-label">Eligible countries</summary><p id="countries-list"></p></details>
+          <details><summary>Work and requirements</summary><p id="work"></p><ul id="needs"></ul></details>
+          <a class="solid" id="apply" data-provider="opentrain" target="_blank" rel="noopener noreferrer">Apply on OpenTrain <span aria-hidden="true">↗</span><span class="sr"> (opens in a new tab)</span></a>
+          <p class="fine">Confirm the latest terms with OpenTrain. GigMeadow receives no fee for this opening.</p>
+        </div>
+        <a class="board-link" href="/">See all jobs on GigMeadow <span aria-hidden="true">→</span></a>
+      </aside>
+      <article>
+        <h2>Explain a speedup someone can reproduce</h2>
+        <p>A fast kernel can produce incorrect output. Give the reviewer a simple reference implementation, one meaningful optimization and enough timing detail to repeat the comparison.</p>
+        <ol>
+          <li><strong>Create a reference result.</strong> Pick a small operation such as an array reduction. Compare the GPU result to a CPU version and explain the tolerance you chose.</li>
+          <li><strong>Change one thing.</strong> Keep the input, device and build settings fixed. Show the code change and state whether your timing includes data transfers.</li>
+          <li><strong>Check awkward sizes.</strong> Repeat the test with an input that leaves a partially filled block. Report a typical run time across several runs and the largest numerical error.</li>
+        </ol>
+        <section class="example">
+          <h3>Example review note</h3>
+          <p>“The first version passed with 1,024 elements but missed the last value with 1,025. I added that size to the test suite before comparing the two kernels.”</p>
+        </section>
+        <h3>Before you apply</h3>
+        <p>Ask what counts as an accepted submission and whether revisions are paid. When pay depends on acceptance, include time spent reproducing issues, documenting tests and revising work in your estimate.</p>
+      </article>
+    </div>
+    <section class="wrap related" aria-labelledby="more">
+      <h2 id="more">More portfolio guides</h2>
+      <div>
+        <a href="/unreal-engine-developer">Unreal Engine developer <span aria-hidden="true">→</span></a>
+        <a href="/technical-3d-artist">Technical 3D artist <span aria-hidden="true">→</span></a>
+        <a href="/media-programmer">Media programmer <span aria-hidden="true">→</span></a>
+        <a href="/ai-output-evaluator">AI output evaluator <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p>© 2026 GigMeadow</p>
+    <a href="/">Remote AI job board</a>
+    <a href="/privacy">Privacy &amp; referrals</a>
+  </footer>
+</body>
+</html>

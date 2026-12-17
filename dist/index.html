@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7faf9">
+  <title>GigMeadow · Find paid AI gigs in your field</title>
+  <meta name="description" content="Search remote AI training and evaluation contracts in software, art, writing, education, finance, law and healthcare. Check pay, location and requirements before applying.">
+  <link rel="icon" type="image/svg+xml" href="sprout.svg">
+  <link rel="canonical" href="https://gigmeadow.com/">
+  <meta property="og:title" content="GigMeadow · Find paid AI gigs in your field">
+  <meta property="og:description" content="Find remote AI projects, compare pay and check eligible countries before applying.">
+  <meta property="og:url" content="https://gigmeadow.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://gigmeadow.com/meadow.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image:alt" content="Rolling green hills at GigMeadow">
+  <link rel="stylesheet" href="board.css?v=5">
+  <link rel="stylesheet" href="/featured.css?v=1">
+  <link rel="stylesheet" href="/fields.css?v=1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"GigMeadow","url":"https://gigmeadow.com/","inLanguage":["en","pt-BR"],"description":"Remote AI training and evaluation jobs in software, art, writing, education, finance, law and healthcare."}</script>
+  <script src="roles.js?v=1" defer></script>
+  <script src="partner.js?v=4" defer></script>
+  <script src="feed.js?v=4" defer></script>
+  <script src="/study.js?v=1" defer></script>
+  <script src="board.js?v=7" defer></script>
+  <script src="/measure.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to jobs</a>
+  <header>
+    <div class="head wrap">
+      <a class="brand" href="#headline" aria-label="GigMeadow home"><img src="sprout.svg" alt="" width="39" height="39">GigMeadow</a>
+      <nav aria-label="Job board">
+        <button id="all" aria-pressed="true">Browse jobs</button>
+        <button id="saved" aria-pressed="false"><span data-icon="bookmark"></span>Saved<span id="counter" hidden></span></button>
+        <a href="/match">Find my gigs</a>
+        <a href="/alerts">Job alerts</a>
+        <a href="#guides" class="guideLink">Guides</a>
+      </nav>
+      <a class="linkedin" href="https://www.linkedin.com/company/gigmeadow/" target="_blank" rel="noopener noreferrer" aria-label="Follow GigMeadow on LinkedIn (opens in a new tab)">
+        <span data-icon="linkedin"></span><span>Follow on LinkedIn</span>
+      </a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <img class="scene" src="meadow.svg" width="2172" height="724" alt="" fetchpriority="high">
+      <div class="pitch">
+        <h1 id="headline">Find your next <em>remote opportunity.</em></h1>
+        <p>Paid AI projects in tech, art, writing, education, finance, law and healthcare.</p>
+      </div>
+      <form id="filters" class="wrap" role="search" aria-label="Search jobs">
+        <div class="field query">
+          <label for="query"><span data-icon="search"></span><span class="sr">Job title or skill</span></label>
+          <input type="search" id="query" autocomplete="off" spellcheck="false" placeholder="Search by job title or skill" maxlength="110">
+        </div>
+        <div class="field country">
+          <button type="button" id="where" aria-expanded="false" aria-controls="placeMenu" aria-label="Filter by country">
+            <span data-icon="pin"></span><span id="placeText">All countries</span><span data-icon="down"></span>
+          </button>
+          <div class="place-menu" id="placeMenu" hidden>
+            <input type="search" id="countrySearch" aria-label="Search eligible countries" autocomplete="off" placeholder="Find your country" maxlength="70">
+            <div id="countries" role="group" aria-label="Eligible countries"></div>
+          </div>
+        </div>
+        <div class="field money">
+          <span data-icon="money"></span>
+          <label for="basis" class="sr">Filter by pay type</label>
+          <select id="basis">
+            <option value="all">All pay types</option>
+            <option value="hour">Hourly</option>
+            <option value="task">Per task</option>
+          </select>
+          <span data-icon="down"></span>
+        </div>
+        <button type="submit" class="solid search">Search jobs</button>
+      </form>
+    </section>
+    <section class="wrap results" id="results" aria-labelledby="count" tabindex="-1">
+      <div class="discovery">
+        <label><span class="sr">Filter by field</span>
+          <select id="discipline">
+            <option value="all">All fields</option>
+            <option value="code">Software &amp; data</option>
+            <option value="game">Game development</option>
+            <option value="art">Art &amp; design</option>
+            <option value="writing">Writing &amp; languages</option>
+            <option value="education">Education</option>
+            <option value="finance">Finance</option>
+            <option value="health">Healthcare</option>
+            <option value="legal">Legal</option>
+          </select>
+        </label>
+        <a href="/match"><span>Which AI gigs fit your skills and schedule?</span> <b>Find my matches →</b></a>
+      </div>
+      <aside id="featuredStudy" class="spotlight" aria-labelledby="studyTitle" data-study-live>
+        <div class="feature-text">
+          <p class="feature-label">Featured study <span>Terac</span></p>
+          <h2 id="studyTitle">Bringing your indie game to TV or streaming?</h2>
+          <p>Terac is interviewing developers at small studios with a commercial PC or mobile release. The US and Brazil are eligible.</p>
+        </div>
+        <div class="reward">
+          <strong>$300 <small>USD</small></strong>
+          <p>One payment on approval</p>
+          <p>30 min · Remote</p>
+        </div>
+        <div class="feature-actions">
+          <a class="seeStudy" href="/game-porting">Check eligibility <span aria-hidden="true">→</span></a>
+          <a class="translation" href="/portabilidade" hreflang="pt-BR" lang="pt-BR">Ver em português</a>
+        </div>
+      </aside>
+      <div class="toolbar">
+        <div class="summary">
+          <h2 id="count" aria-live="polite">Job openings</h2>
+          <span class="checked"><span data-icon="check"></span><span id="last"></span></span>
+        </div>
+        <label class="sort"><span data-icon="sort"></span><span class="sr">Sort listings</span>
+          <select id="sort">
+            <option value="picks">Top picks</option>
+            <option value="latest">Newest first</option>
+            <option value="highest">Highest hourly pay</option>
+          </select>
+          <span data-icon="down"></span>
+        </label>
+      </div>
+      <div class="active" id="active" hidden></div>
+      <p id="orderNote" class="note" hidden></p>
+      <div id="jobs"></div>
+      <button type="button" id="loadMore" hidden>Show more jobs</button>
+      <aside class="partnerDirectory" id="directory" aria-label="More jobs" hidden>
+        <div><h3>Explore more AI projects</h3>
+        <p>See the full directory of openings on AITraining.jobs.</p></div>
+        <a id="directoryLink" class="solid" href="https://aitraining.jobs/" target="_blank" rel="noopener noreferrer">Browse AITraining.jobs ↗</a>
+      </aside>
+      <noscript>Enable JavaScript to search these listings, or <a href="https://www.opentrain.ai/jobs/">browse OpenTrain directly</a>.</noscript>
+    </section>
+    <section id="guides" class="wrap" aria-labelledby="guide-title" tabindex="-1">
+      <h2 id="guide-title">Before you apply</h2>
+      <p>See what to put in your portfolio and check for a matching opening.</p>
+      <div class="reads">
+        <a href="/unreal-engine-developer"><b>Unreal Engine developers</b>Show how you tracked down a gameplay bug.</a>
+        <a href="/technical-3d-artist"><b>Technical 3D artists</b>Show how a model behaves in a simulation.</a>
+        <a href="/gpu-programmer"><b>GPU programmers</b>Make a performance improvement measurable.</a>
+        <a href="/media-programmer"><b>Media programmers</b>Show a tool catching a broken export.</a>
+        <a href="/ai-output-evaluator"><b>AI output evaluators</b>Turn a wrong answer into a test case.</a>
+        <a lang="pt-BR" hreflang="pt-BR" href="/brasil"><b>Vagas de IA no Brasil</b>Confira os requisitos e filtre as vagas para o Brasil.</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p>© 2026 GigMeadow</p>
+    <p>Listings via <a href="https://www.opentrain.ai/jobs/" target="_blank" rel="noopener noreferrer">OpenTrain</a> and <a href="https://aitraining.jobs/apps" target="_blank" rel="noopener noreferrer">AITraining.jobs</a>.</p>
+    <a href="/privacy">Privacy &amp; referrals</a>
+    <button id="help">How we check jobs</button>
+  </footer>
+  <dialog id="details" aria-labelledby="roleTitle">
+    <div class="detail-wrap">
+      <div class="dialog-top">
+        <button type="button" class="close" aria-label="Close" autofocus><span data-icon="close"></span></button>
+      </div>
+      <div id="detailBody" tabindex="0"></div>
+      <p id="feeNote" hidden>GigMeadow may earn a referral fee if you start paid work through this link.</p>
+      <div id="copyResult" role="status" hidden></div>
+      <div id="actions"></div>
+    </div>
+  </dialog>
+  <div class="sr" id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>

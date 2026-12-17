@@ -1,0 +1,193 @@
+const board = {
+  "countries": [
+    "Algeria",
+    "Argentina",
+    "Austria",
+    "Bahrain",
+    "Bangladesh",
+    "Belgium",
+    "Brazil",
+    "Canada",
+    "Chile",
+    "Colombia",
+    "Denmark",
+    "Egypt",
+    "France",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "India",
+    "Indonesia",
+    "Italy",
+    "Japan",
+    "Jordan",
+    "Kazakhstan",
+    "Kenya",
+    "Kuwait",
+    "Kyrgyzstan",
+    "Lebanon",
+    "Malaysia",
+    "Mexico",
+    "Morocco",
+    "Netherlands",
+    "Nigeria",
+    "Oman",
+    "Pakistan",
+    "Palestine",
+    "Peru",
+    "Philippines",
+    "Portugal",
+    "Qatar",
+    "Saudi Arabia",
+    "Singapore",
+    "South Africa",
+    "Spain",
+    "Sri Lanka",
+    "Switzerland",
+    "Taiwan",
+    "Thailand",
+    "Tunisia",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Uzbekistan",
+    "Vietnam"
+  ],
+  "jobs": [
+    {
+      "id": "cmwji2fbr00j907jn8p4oueje",
+      "title": "Unreal Engine Developer",
+      "type": "game",
+      "tags": [
+        "Unreal Engine",
+        "C++",
+        "Blueprints"
+      ],
+      "posted": "2026-11-16",
+      "checked": "2026-12-15",
+      "basis": "hour",
+      "min": 50,
+      "max": 100,
+      "hours": "Flexible hours",
+      "work": "Review AI-generated gameplay code, debug Unreal projects and explain how you would improve the gameplay systems.",
+      "needs": [
+        "Professional experience developing and optimizing gameplay in Unreal Engine with C++ and Blueprints.",
+        "A public portfolio, GitHub repository or link to an Unreal project you built.",
+        "Strong written English for documenting technical decisions."
+      ],
+      "tip": "Choose a public project that shows your gameplay code. Check that the reviewer can open the link without signing in.",
+      "listing": "https://www.opentrain.ai/jobs/unreal-engine-developer--cmwji2fbr00j907jn8p4oueje/",
+      "apply": "https://www.opentrain.ai/app/api/out/cmwji2fbr00j907jn8p4oueje?ch=www_seo",
+      "keywords": "game developer gameplay programming UEFN debugger"
+    },
+    {
+      "id": "cmx4crxa2000208l3ol5kdp08",
+      "title": "Technical 3D Artist, Simulation Assets & Digital Twins",
+      "type": "art",
+      "tags": [
+        "Blender",
+        "Unity",
+        "PBR",
+        "NVIDIA RTX"
+      ],
+      "posted": "2026-12-01",
+      "checked": "2026-12-15",
+      "basis": "hour",
+      "min": 30,
+      "max": 100,
+      "hours": "Flexible hours",
+      "work": "Turn scans, measurements and CAD files into digital twins. Test the scale, surface materials and collision geometry in a simulation.",
+      "needs": [
+        "A Windows or Linux workstation with an NVIDIA RTX graphics card.",
+        "Professional experience in technical art, CAD, 3D modeling or environment design using Blender, Maya or similar tools.",
+        "Experience with Unity, Unreal, Isaac Sim or a comparable engine, plus PBR materials, UVs, asset export and rigid-body physics.",
+        "Fluent English."
+      ],
+      "tip": "Check your hardware first. Pick an asset where you can show both the visual match and the collision setup.",
+      "listing": "https://www.opentrain.ai/jobs/technical-3d-artist-simulation-ready-assets-and-digital-twins--cmx4crxa2000208l3ol5kdp08/",
+      "apply": "https://www.opentrain.ai/app/api/out/cmx4crxa2000208l3ol5kdp08?ch=www_seo",
+      "keywords": "3D artist Unreal Engine rendering physics NVIDIA Omniverse USD Maya 3ds Max SolidWorks Fusion 360 FBX glTF URDF"
+    },
+    {
+      "id": "cmxotjng2000002lkme7pjhoo",
+      "title": "Sr. GPU Programmer for LLM Training (English)",
+      "type": "gpu",
+      "tags": [
+        "CUDA",
+        "WebGPU",
+        "GLSL",
+        "C++"
+      ],
+      "posted": "2026-12-15",
+      "checked": "2026-12-15",
+      "basis": "task",
+      "min": 60,
+      "max": 120,
+      "hours": "Flexible hours",
+      "work": "Write and tune GPU kernels and shaders for language model training, then connect them to C++ code running on the CPU.",
+      "needs": [
+        "Experience programming GPUs with CUDA, WebGPU or GLSL and writing C++ integrations.",
+        "Ability to explain how GPU architecture affects kernel and shader performance.",
+        "Professional fluency in English."
+      ],
+      "tip": "Prepare a concrete optimization example, including what you measured before and after the change.",
+      "listing": "https://www.opentrain.ai/jobs/gpu-programmer-for-llm-training--cmxotjng2000002lkme7pjhoo/",
+      "apply": "https://www.opentrain.ai/app/api/out/cmxotjng2000002lkme7pjhoo?ch=www_seo",
+      "keywords": "graphics programming deep learning parallel computing machine learning"
+    },
+    {
+      "id": "cmxibvzfz002u07jph4bsy2tr",
+      "title": "Media Programmer (Audio, Video, Graphics and 3D)",
+      "type": "media",
+      "tags": [
+        "Python",
+        "Audio & video",
+        "3D graphics"
+      ],
+      "posted": "2026-12-11",
+      "checked": "2026-12-15",
+      "basis": "task",
+      "min": 60,
+      "max": 120,
+      "hours": "15+ hours per week",
+      "work": "Build scripts, plugins or tests for media workflows. Compare AI-generated results against repeatable quality checks.",
+      "needs": [
+        "You have built a media tool or automated a technical workflow. Python is preferred.",
+        "Practical expertise in audio, video, graphics, imaging, 3D or animation.",
+        "Examples of your work and a way to reproduce your tests.",
+        "Professional English and at least 15 hours available each week."
+      ],
+      "tip": "Have a tool, plugin or demo ready. Show how you tested the output and what a passing result looks like.",
+      "listing": "https://www.opentrain.ai/jobs/media-programmer-audio-video-graphics-and-3d--cmxibvzfz002u07jph4bsy2tr/",
+      "apply": "https://www.opentrain.ai/app/api/out/cmxibvzfz002u07jph4bsy2tr?ch=www_seo",
+      "keywords": "multimedia motion sound editing pipelines animation scripts media programming"
+    },
+    {
+      "id": "cmxja6xuw001c07l8c4sz9ihp",
+      "title": "Software Developer (English) for AI Output Evaluation",
+      "type": "code",
+      "tags": [
+        "Claude",
+        "Python",
+        "Microsoft 365"
+      ],
+      "posted": "2026-12-11",
+      "checked": "2026-12-15",
+      "basis": "hour",
+      "min": 65,
+      "max": 120,
+      "hours": "Ad hoc work",
+      "work": "Use Claude to review documents, spreadsheets and other work products. Explain which AI outputs are correct, useful and ready to use.",
+      "needs": [
+        "A paid Microsoft 365 subscription that includes Word, Excel and PowerPoint.",
+        "A bachelor’s degree or higher in a relevant computing field and practical programming experience.",
+        "Experience using Claude with Google Workspace and Microsoft Office, plus Claude Cowork.",
+        "Professional English. Prior AI training experience is optional."
+      ],
+      "tip": "The project offers work as research needs arise. There is no guaranteed number of hours.",
+      "listing": "https://www.opentrain.ai/jobs/software-developer-for-ai-output-evaluation--cmxja6xuw001c07l8c4sz9ihp/",
+      "apply": "https://www.opentrain.ai/app/api/out/cmxja6xuw001c07l8c4sz9ihp?ch=www_seo",
+      "keywords": "Java Rust Go C++ JavaScript TypeScript AI evaluation Google Docs Slides Sheets Word Excel PowerPoint coding"
+    }
+  ]
+};

@@ -1,0 +1,13 @@
+.discovery{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 23px}
+.discovery select{font-size:.95rem;background:white;border:1px solid #cfded8;padding:10px 15px;min-height:44px;border-radius:12px}
+.discovery a{text-decoration:none;font-size:.96rem;color:#465b63;display:flex;align-items:center;gap:12px;text-wrap:balance}
+.discovery b{color:var(--green);font-size:.96rem}
+.discovery a:hover b{text-decoration:underline}
+.icon-tile.health{background:#fdebec;color:#ae445a}
+.icon-tile.law{background:#f3ecfd;color:#7445a6}
+.icon-tile.writing{background:#e6f2fe;color:#2968a0}
+.icon-tile.finance{background:#e0f6ec;color:#046953}
+.icon-tile.education{background:#fff3dc;color:#9a610f}
+@media(max-width:860px){.discovery a span{display:none}.guideLink{display:none}}
+@media(max-width:540px){.discovery{gap:8px;margin-bottom:16px}.discovery select{width:min(44vw,188px);padding:7px;font-size:.9rem}.discovery b{font-size:.87rem}}
+@media(max-width:355px){.discovery{flex-wrap:wrap}.discovery select{width:100%}.discovery label{width:100%}}

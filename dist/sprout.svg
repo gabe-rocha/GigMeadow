@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="GigMeadow sprout">
+  <path fill="#00694f" d="M29 37C27 15 41 6 60 6c-1 19-10 31-31 31Z"/>
+  <path fill="#55ac59" d="M31 44C14 45 4 35 3 19c17-1 28 8 28 25Z"/>
+  <path fill="none" stroke="#00694f" stroke-width="5" stroke-linecap="round" d="M32 55c2-8 1-12-5-16M32 48c-2-9 0-16 7-23"/>
+  <path fill="#e5f9db" d="M31 37c4-9 10-14 18-20L34 36Zm-2 7c-3-6-8-11-16-15l14 15Z"/>
+  <path fill="#00694f" d="M6 57q23-15 52-1-26-4-48 4-5 1-4-3Z"/>
+</svg>

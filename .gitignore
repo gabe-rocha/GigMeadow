@@ -1,0 +1,29 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.key
+*.pem
+*.p12
+*.pfx
+.wrangler/
+.vars/
+# Local state and data exports
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.tsv
+*.log
+*.zip
+*.har
+*.heapsnapshot
+coverage/
+node_modules/
+# Developer-specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

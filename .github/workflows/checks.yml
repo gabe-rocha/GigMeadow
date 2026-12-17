@@ -1,0 +1,22 @@
+name: Checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node tools/check.mjs
+      - run: node --test
+      - run: node tools/demo.mjs
+      - name: Verify the committed guides match the generator
+        run: |
+          node tools/build-pages.mjs
+          git diff --exit-code -- dist

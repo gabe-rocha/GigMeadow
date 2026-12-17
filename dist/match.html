@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://www.opentrain.ai https://aitraining.jobs; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Which AI gigs fit you? | GigMeadow</title>
+  <meta name="description" content="Match your field, location, skills and weekly availability with paid remote AI projects. See advertised pay and what to check before applying. No account needed.">
+  <link rel="canonical" href="https://gigmeadow.com/match">
+  <meta property="og:title" content="Which AI gigs fit you?">
+  <meta property="og:description" content="See what remote AI projects pay and what you need to apply. Free, with no sign-in.">
+  <meta property="og:image" content="https://gigmeadow.com/meadow.jpg">
+  <meta property="og:url" content="https://gigmeadow.com/match">
+  <link rel="icon" href="/sprout.svg">
+  <link rel="stylesheet" href="/board.css?v=5">
+  <link rel="stylesheet" href="/match.css?v=1">
+  <script defer src="/roles.js?v=1"></script>
+  <script defer src="/partner.js?v=4"></script>
+  <script defer src="/feed.js?v=4"></script>
+  <script defer src="/match-engine.js?v=1"></script>
+  <script defer src="/match.js?v=1"></script>
+</head>
+<body class="matcher">
+  <header><div class="head wrap">
+    <a class="brand" href="/"><img src="/sprout.svg" alt="" width="39" height="39">GigMeadow</a>
+    <div class="links"><a href="/">Browse jobs</a><a href="/alerts">Job alerts</a></div>
+  </div></header>
+  <main>
+    <div class="landscape">
+      <h1>Which AI gigs <em>fit you?</em></h1>
+      <p>Compare pay and requirements for remote projects in your field.</p>
+    </div>
+    <div class="m-wrap">
+      <noscript>Please turn on JavaScript to match openings in your browser.</noscript>
+      <form id="profile" class="sheet" autocomplete="off">
+        <fieldset>
+          <legend>What do you do?</legend>
+          <label class="any"><input type="radio" name="area" value="all" checked><span>Any field</span></label>
+          <div class="tiles">
+            <label><input type="radio" name="area" value="code"><span><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></svg>Software &amp; data</span></label>
+            <label><input type="radio" name="area" value="writing"><span><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23"><path d="M4 15 16 3l5 5L9 20l-6 1zM14 5l5 5M4 15l5 5"/></svg>Writing &amp; languages</span></label>
+            <label><input type="radio" name="area" value="education"><span><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg>Education</span></label>
+            <label><input type="radio" name="area" value="finance"><span><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23"><path d="M3 21h18M5 17v-5h3v5M11 17V9h3v8M17 17V4h3v13M3 9l9-6"/></svg>Finance</span></label>
+            <label><input type="radio" name="area" value="health"><span><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg>Healthcare</span></label>
+            <label><input type="radio" name="area" value="legal"><span><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23"><path d="M12 3v17m-5 1h10M4 7l16-2M5 7l-3 8q3 4 6 0zM19 5l-3 8q3 4 6 0z"/></svg>Legal</span></label>
+            <label><input type="radio" name="area" value="game"><span><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23"><path d="M8 6h8q4 0 5 6l1 5c.5 3-2 4-4 2l-3-3H9l-3 3c-2 2-4.5 1-4-2l1-5q1-6 5-6zM6 11h4m-2-2v4m7-1h.2m2-2h.2"/></svg>Game development</span></label>
+            <label><input type="radio" name="area" value="art"><span><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23"><path d="M14 11l6-9 2 2-8 10M9 15q0-4 4-4l2 3q0 4-4 4M9 15q-6-1-6 6 7 1 8-3"/></svg>Art &amp; design</span></label>
+          </div>
+        </fieldset>
+        <div class="inputs">
+          <label>Country<select id="market" required><option value="">Where do you live?</option></select></label>
+          <label>Experience in this field<select id="experience" required><option value="">Select a level</option><option value="entry">Just starting out</option><option value="professional">Professional</option><option value="senior">Senior or specialist</option></select></label>
+          <label>English proficiency<select id="english" required><option value="">Select a level</option><option value="learning">Still learning</option><option value="working">Working proficiency</option><option value="fluent">Fluent</option></select></label>
+          <label>Hours available per week<input type="number" id="hours" min="1" max="168" step="1" required inputmode="numeric" placeholder="e.g. 10"></label>
+          <label class="skills">Skills <small>(optional)</small><input type="text" id="skills" maxlength="120" placeholder="e.g. Python, bookkeeping, Portuguese" spellcheck="false"></label>
+        </div>
+        <div class="submit-row">
+          <p><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg> No sign-in. Your answers stay in this browser.</p>
+          <button type="submit" class="solid" id="find" disabled>Find my matches <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+      <p id="progress" role="status"></p>
+      <section id="matches" aria-labelledby="heading" hidden>
+        <div class="result-line"><h2 id="heading" tabindex="-1"></h2><button id="edit">Edit answers</button></div>
+        <p id="summary"></p>
+        <p id="source-note"></p>
+        <aside id="prep" hidden><h3>What you can prepare</h3><p id="tip"></p></aside>
+        <div id="list"></div>
+        <button id="more" hidden>Show more matches</button>
+        <div class="subscribe" id="updates">
+          <div><h3>Want new gigs in your inbox?</h3><p>Join the list for weekly US and Brazil openings.</p></div>
+          <a class="solid" id="alert-link" href="/alerts">Get job alerts →</a>
+        </div>
+      </section>
+      <p class="scope">We check AITraining.jobs for the US and Brazil and OpenTrain for 52 countries. Matches are suggestions. The provider decides who qualifies.</p>
+    </div>
+  </main>
+  <footer class="wrap"><a href="/">Browse all jobs</a><button id="copy">Copy matcher link</button><a href="/privacy">Privacy &amp; referrals</a></footer>
+</body>
+</html>

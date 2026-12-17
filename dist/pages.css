@@ -1,0 +1,68 @@
+.head{padding-block:12px}
+.back,.board-link,.related a{color:var(--green);font-weight:630;text-decoration:none}
+.back,.board-link{display:inline-flex;align-items:center;gap:8px;min-height:42px}
+.back:hover,.board-link:hover,footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.guide-banner{background:linear-gradient(90deg,#effcf6 5%,#effcf6f7 32%,#effcf6d9 49%,#effcf603 88%),url('/meadow.svg') center 60%/cover;border-bottom:1px solid var(--rule)}
+.guide-banner .wrap{padding:48px 0 50px}
+.eyebrow{color:#066349;letter-spacing:.085em;text-transform:uppercase;font-size:.765rem;font-weight:700}
+.eyebrow span{opacity:.5;margin:0 7px}
+h1{margin:13px 0 14px;font-size:clamp(2.5rem,4.45vw,3.8rem);text-wrap:balance}
+.intro{color:#234653;max-width:57%;font-size:1.12rem;line-height:1.55;text-wrap:pretty}
+.columns{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(320px,1fr);gap:clamp(30px,5vw,74px);align-items:start;margin-top:40px}
+article{grid-column:1;grid-row:1;font-size:1.06rem}
+article h2{font-size:clamp(1.65rem,2.4vw,1.95rem);line-height:1.18;text-wrap:balance}
+article h3{font-size:1.22rem;letter-spacing:-.03em}
+article p,article li,.opening p,.opening li{color:#35545e;line-height:1.6;text-wrap:pretty}
+article p{margin-top:9px}
+article strong{color:var(--ink)}
+ol{padding:0;margin:24px 0;counter-reset:step;list-style:none}
+ol li{position:relative;padding-left:42px;counter-increment:step}
+ol li+li{margin-top:18px}
+ol li::before{content:counter(step);position:absolute;left:0;top:0;color:#066349;background:#deefe7;font-size:.94rem;font-weight:700;width:30px;line-height:30px;text-align:center;border-radius:50%}
+.example{margin:27px 0;padding:20px 24px;border-radius:4px 14px 14px 4px;background:#e7f5ed;border-left:4px solid #268660}
+.example h3{color:#086347;font-size:.94rem;letter-spacing:0}
+.example p{color:#173c37;font-family:Georgia,serif;font-size:1.19rem;line-height:1.5}
+.opening{grid-column:2;grid-row:1;border:1px solid var(--rule);border-radius:19px;box-shadow:0 4px 12px #09283905;background:white;padding:25px;font-size:.94rem}
+.opening h2{font-size:1.05rem;letter-spacing:-.02em}
+#availability{font-size:.88rem;margin-top:5px;color:#336152}
+.opening h3{font-size:1.28rem;letter-spacing:-.025em;line-height:1.3;margin:16px 0 13px}
+.rate{padding:14px 15px;border-radius:12px;background:#e8f8ef;color:#00563d}
+.rate strong{font-size:1.15rem;letter-spacing:-.025em}
+.rate p{font-size:.9rem;line-height:1.45;margin-top:3px;color:#145642}
+#schedule{margin:12px 0;line-height:1.45}
+.opening details{border-top:1px solid var(--rule)}
+.opening summary{cursor:pointer;line-height:1.5;padding:11px 0;color:var(--green);font-weight:630}
+.opening details p,.opening ul{font-size:.9rem;margin:0 0 13px}
+.opening ul{padding-left:21px}
+.opening li+li{margin-top:6px}
+.opening .solid{margin:10px 0}
+.opening .fine{font-size:.835rem;line-height:1.45;color:var(--soft)}
+.board-link{margin-top:13px;border-top:1px solid var(--rule);width:100%;padding-top:12px}
+.related{margin-top:44px;padding-top:29px;border-top:1px solid var(--rule)}
+.related>div{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.related a{display:flex;align-items:center;justify-content:space-between;background:#fff;padding:17px 20px;border:1px solid var(--rule);border-radius:14px;gap:14px}
+.related a:hover{border-color:#92beaa;background:#effaf5}
+.related span,.board-link span,.back span{font-size:1.16rem}
+@media(max-width:810px){
+  .head{height:66px}
+  .columns{grid-template-columns:minmax(0,1fr);gap:30px;margin-top:24px}
+  .opening,article{grid-column:1;grid-row:auto}
+  .opening{padding:20px}
+  .guide-banner{background:linear-gradient(180deg,#effcf6 10%,#effcf6ec 54%,#effcf6d1 72%,#effcf600 100%),url('/meadow.svg') right bottom/auto 84% no-repeat}
+  .guide-banner .wrap{padding:34px 0 82px}
+  .intro{max-width:580px;font-size:1rem}
+  article{font-size:1rem}
+  .related a{font-size:.94rem;padding:14px 16px}
+}
+@media(max-width:560px){
+  .head{display:flex;gap:5px}
+  .head .brand{font-size:1.22rem;gap:7px}
+  .back{font-size:.875rem;gap:4px}
+  .eyebrow{font-size:.7rem}
+  h1{line-height:1.04;font-size:clamp(2rem,9.8vw,2.7rem)}
+  .guide-banner .wrap{padding:27px 0 75px}
+  .columns{margin-top:17px}
+  .example{padding:17px}
+  .example p{font-size:1.12rem}
+  .related>div{grid-template-columns:1fr;gap:9px}
+}

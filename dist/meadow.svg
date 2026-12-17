@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" viewBox="0 0 2172 724" preserveAspectRatio="none" role="img" aria-label="Morning light across a rolling green meadow">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#cfefec"/>
+      <stop offset=".65" stop-color="#f2fadd"/>
+      <stop offset="1" stop-color="#fff4c5"/>
+    </linearGradient>
+    <linearGradient id="slope" x2=".88" y2=".22">
+      <stop stop-color="#76bf8d"/>
+      <stop offset="1" stop-color="#d4ec97"/>
+    </linearGradient>
+    <linearGradient id="grass" x2="1" y2=".25">
+      <stop stop-color="#4aa780"/>
+      <stop offset=".46" stop-color="#a2d876"/>
+      <stop offset="1" stop-color="#5cb381"/>
+    </linearGradient>
+    <g id="poplar">
+      <path fill="#3b906f" d="M-2 0v-20c-25-10-7-93 2-93s27 83 2 93V0Z"/>
+      <path fill="#67b878" d="M0-113c9 0 27 83 2 93L0-86Z"/>
+    </g>
+    <g id="grass-tips" fill="#f1f9bb">
+      <path d="m0 0-8-13Q-1-11 0 0m4 0q-2-12 4-20Z"/>
+      <circle cx="17" cy="-6" r="3"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h2172v724H0Z"/>
+  <circle cx="1700" cy="421" r="109" fill="#fff7c2" opacity=".55"/>
+  <circle cx="1700" cy="421" r="68" fill="#fffdef"/>
+  <path fill="#d2edce" d="M0 426Q132 366 362 443T800 466Q955 445 1100 475T1500 445Q1600 407 1720 438T1900 419Q2030 360 2172 389V724H0Z"/>
+  <path fill="#abdcb3" d="M0 443Q160 420 408 506T882 528Q1098 477 1347 505T1772 476Q1992 420 2172 476V724H0Z"/>
+  <path fill="url(#slope)" d="M0 471C390 451 485 578 844 579S1270 482 1590 547Q1820 595 2172 530V724H0Z"/>
+  <path fill="#8acc8a" d="M2172 449C1692 478 1715 610 1215 590S508 511 0 616V724H2172Z"/>
+  <path fill="#c7e888" d="M2172 465Q2032 472 1871 533T1560 609Q1721 578 1836 529T2172 449Z"/>
+  <g opacity=".86">
+    <use href="#poplar" transform="translate(288 562) scale(.63)"/>
+    <use href="#poplar" transform="translate(313 566) scale(.97)"/>
+    <use href="#poplar" transform="translate(348 576) scale(.7)"/>
+    <use href="#poplar" transform="translate(1770 573) scale(.66)"/>
+    <use href="#poplar" transform="translate(1796 570) scale(.98)"/>
+    <use href="#poplar" transform="translate(1836 567) scale(.48)"/>
+  </g>
+  <path fill="url(#grass)" d="M0 518C366 481 433 641 876 621S1578 507 1930 591Q2040 615 2172 603V724H0Z"/>
+  <path fill="#d8ec91" d="M1715 551C1278 615 1512 653 1863 724H1672C1374 638 1275 611 1715 551Z"/>
+  <path fill="#348769" opacity=".58" d="M0 583Q152 524 392 636T910 724H0Zm2172-27Q2058 547 1942 634T1558 724H2172Z"/>
+  <path fill="#69b66f" d="M0 629Q163 555 464 724H0Zm2172-13Q2090 577 1849 724h323Z"/>
+  <g opacity=".8">
+    <use href="#grass-tips" x="83" y="681"/>
+    <use href="#grass-tips" x="155" y="654"/>
+    <use href="#grass-tips" x="194" y="695"/>
+    <use href="#grass-tips" x="336" y="647"/>
+    <use href="#grass-tips" x="1912" y="630"/>
+    <use href="#grass-tips" x="2021" y="696"/>
+    <use href="#grass-tips" x="2104" y="663"/>
+    <use href="#grass-tips" x="2139" y="678"/>
+  </g>
+</svg>

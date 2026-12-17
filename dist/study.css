@@ -1,0 +1,38 @@
+.guide-banner h1{max-width:69%;text-wrap:pretty}
+.guide-banner em{white-space:nowrap}
+.study-jump{display:none}
+#requirements,#terms{scroll-margin-top:24px}
+.experience{background:#e6f5ed;border-left:4px solid #238666;border-radius:4px 14px 14px 4px;padding:18px 22px;margin:26px 0}
+.experience h3{color:#075b43;font-size:1.065rem;line-height:1.35;letter-spacing:-.015em}
+.experience p{color:#264f49;font-size:.97rem;margin-top:6px}
+.opening{padding:clamp(19px,2.15vw,27px);box-shadow:0 8px 28px #15382a08}
+.opening h2{color:#35545e;font-size:.94rem;font-weight:600;letter-spacing:0}
+.opening .rate{padding:0;background:none;margin-top:5px}
+.rate strong{color:var(--green);font-size:clamp(2rem,3.2vw,2.6rem);line-height:1.12;letter-spacing:-.046em}
+.rate p{color:#35545e;margin-top:7px}
+.opening dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;background:#eef8f3;border-radius:12px;margin:18px 0;padding:16px;line-height:1.4;font-size:.9rem}
+.opening dt{font-weight:650;color:#125944}
+.opening dd{margin:0;color:#1a433d}
+.opening .commission{font-size:.89rem;line-height:1.48;color:#39585a;border-top:1px solid var(--rule);padding-top:16px;margin-top:16px}
+.commission a{color:var(--green);font-weight:600}
+.opening .solid{margin:16px 0 0;text-align:center;font-size:1rem}
+.opening .solid span[aria-hidden]{font-size:1.2rem}
+.opening .fine{margin-top:12px}
+@media(min-width:811px) and (min-height:780px){
+  .opening{position:sticky;top:24px}
+}
+@media(max-width:810px){
+  .guide-banner h1{max-width:none}
+  .guide-banner .wrap{padding-bottom:65px}
+  .study-jump{display:inline-flex;align-items:center;min-height:42px;gap:8px;margin-top:11px;font-size:.94rem;line-height:1.35;font-weight:650;color:#07523f;text-decoration:none;border-radius:12px;background:#ffffffed;padding:10px 14px;box-shadow:0 2px 9px #0b352a0d}
+  .study-jump:hover{background:#fff;text-decoration:underline;text-underline-offset:3px}
+  .study-jump span{font-size:1.2rem}
+  .experience{padding:16px 18px}
+  .opening{padding:22px}
+  .opening dl{grid-template-columns:max-content minmax(0,1fr)}
+}
+@media(max-width:390px){
+  .opening{padding:18px}
+  .opening dl{padding:13px;column-gap:10px}
+  .study-jump{padding-inline:11px;font-size:.87rem}
+}
